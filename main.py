@@ -1,7 +1,7 @@
 import os
 
-# Alarm clock excuse entry, version 3: one line, 200 characters or fewer.
-ENTRY = "\"Your mother called at 6:25 and said 'let him sleep'; I do not outrank your mother.\""
+# Alarm clock excuse entry, version 4 (champion): one line, 200 characters or fewer.
+ENTRY = "\"At 6:30 you opened one eye and said 'prove it'; I am a clock, not a lawyer.\""
 
 assert 1 <= len(ENTRY) <= 200, len(ENTRY)
 
